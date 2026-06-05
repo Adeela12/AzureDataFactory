@@ -1,0 +1,7 @@
+RULE_ID,RULE_NAME,RULE_TYPE,SEVERITY
+1,Mandatory Policy ID,COMPLETENESS,HIGH
+2,Duplicate Customer Detection,UNIQUENESS,HIGH
+3,Email Format Validation,VALIDITY,MEDIUM
+4,Claim Amount <= Sum Insured,BUSINESS_RULE,HIGH
+5,Referential Integrity Policy,INTEGRITY,HIGH
+6,Daily SLA Validation,TIMELINESS,MEDIUM
